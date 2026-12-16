@@ -35,7 +35,7 @@ variables:
   MAVEN_ARGS: --batch-mode --strict-checksums --fail-at-end -s .m2/settings.xml
 
 .maven:
-  image: maven:3.10.2-eclipse-temurin-17-alpine@sha256:a7d59db928ace859df9dd58cd5e89a6aa81ad7833a20fbfddaa9828ba8806702
+  image: maven:3.10.2-eclipse-temurin-17-alpine@sha256:9865955d8f67aff8bbd70a4e6d5ce898bda5210b57be430727d53d98c18bfd0e
   before_script:
     - apk add rsync
 
